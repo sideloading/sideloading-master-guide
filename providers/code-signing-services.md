@@ -100,6 +100,19 @@ Founded in 2014, [iOSGods](https://iosgods.com/) is a well-known community of iO
 
 
 
+## [CertDrop](https://certdrop.app/)
+
+A code-signing certificate service selling device-matched Apple developer certificates (.p12 certificate, provisioning profile and password) for one device. Certificates are valid for up to 360 days, and the three Standard plans differ only in their revocation replacement period: Basic US$8, Plus US$11 and Full US$14. A separate JIT + Distribution set costs US$14. They accept card and Apple Pay (via Stripe) and crypto (via NOWPayments). Standard certificates are delivered automatically by email (iCloud email addresses are not accepted).
+
+### Features
+
+* ✅ Third-Party app library (private IPA Library included with Standard certificates)
+* ✅ Revocation replacement (one eligible replacement within 30, 180 or 330 days depending on the plan, and the period does not restart after a replacement)
+* ✅ Certificate files can be used with compatible signing apps (e.g. Feather, ESign)
+* ✅ Support (email support@certdrop.app and [Telegram](https://t.me/CertDropSupportBot))
+
+
+
 ### Other mentions:
 
 **iPAWiND**: $39.99/y and unconfirmed support/development.
