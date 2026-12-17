@@ -100,6 +100,20 @@ Founded in 2014, [iOSGods](https://iosgods.com/) is a well-known community of iO
 
 
 
+## [IPAFuse](https://ipafuse.com/en/pricing)
+
+IPAFuse sells iOS signing certificates for one iPhone or iPad per order, registered by UDID. Each certificate download includes a .p12 file, its password and a matching .mobileprovision file for on-device signers such as Feather or ESign. Payment is by card through Stripe or in USDT on TRC20 or BNB Smart Chain (BEP20) \[[source](https://ipafuse.com/en/pricing)].
+
+### Features
+
+* ✅ Plans with 90, 180 or 350 days of revocation coverage. Coverage starts at first issuance, and a free reissue during coverage keeps the original end date \[[source](https://ipafuse.com/en/pricing)]
+* ✅ Online signing for IPA files you own or are authorized to use, with any valid certificate from a paid order
+* ✅ Order lookup by UDID
+* ⛔ One device per order. No app library
+* ⛔ A processed refund disables the certificate and ends downloads and online signing \[[source](https://ipafuse.com/en/refund-policy)]
+
+
+
 ### Other mentions:
 
 **iPAWiND**: $39.99/y and unconfirmed support/development.
